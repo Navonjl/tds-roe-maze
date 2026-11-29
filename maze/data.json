@@ -1,1 +1,8 @@
-{"code": "tds-055c287ab5", "orders": 14, "revenue": 2087, "top_item": "tea"}
+{
+  "code": "tds-055c287ab5",
+  "orders": 14,
+  "revenue": 2087,
+  "top_item": "tea",
+  "version": 2,
+  "currency": "INR"
+}
